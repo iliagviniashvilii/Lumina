@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Secure Checkout - LUMINA Essence">
+    <meta name="theme-color" content="#F9F7F2">
+    <title>Checkout | LUMINA Essence</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="checkout-page">
+
+    <!-- Full Nav for Checkout -->
+    <nav class="navbar checkout-nav">
+        <div class="container nav-container">
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Re-ordered for Centered Logo Layout on Checkout: Links Left, Logo Center, Actions Right -->
+            <a href="index.html" class="logo">LUMINA.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="cart-btn" aria-label="Cart">
+                    <svg class="cart-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container checkout-container">
+        <div class="checkout-grid">
+            <!-- Left Column: Forms -->
+            <div class="checkout-forms fade-in-up">
+                <div class="breadcrumb">
+                    <a href="index.html">Cart</a> <span class="separator">></span> <span
+                        class="current">Information</span> <span class="separator">></span> <span>Payment</span>
+                </div>
+
+                <form id="checkout-form">
+                    <!-- Contact Info -->
+                    <section class="form-section">
+                        <div class="section-head">
+                            <h3>Contact Information</h3>
+                            <a href="#" class="login-link">Log in</a>
+                        </div>
+                        <input type="email" id="email" placeholder="Email address" required class="form-input full">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="marketing">
+                            <label for="marketing">Email me with news and offers</label>
+                        </div>
+                    </section>
+
+                    <!-- Shipping Address -->
+                    <section class="form-section">
+                        <h3>Shipping Address</h3>
+                        <div class="form-row">
+                            <select id="country" class="form-input full">
+                                <option value="US">United States</option>
+                                <option value="CA">Canada</option>
+                                <option value="UK">United Kingdom</option>
+                            </select>
+                        </div>
+                        <div class="form-row two-col">
+                            <input type="text" placeholder="First name" required class="form-input">
+                            <input type="text" placeholder="Last name" required class="form-input">
+                        </div>
+                        <input type="text" placeholder="Address" required class="form-input full">
+                        <input type="text" placeholder="Apartment, suite, etc. (optional)" class="form-input full">
+                        <div class="form-row three-col">
+                            <input type="text" placeholder="City" required class="form-input">
+                            <select class="form-input">
+                                <option value="" disabled selected>State</option>
+                                <option value="NY">NY</option>
+                                <option value="CA">CA</option>
+                                <option value="TX">TX</option>
+                            </select>
+                            <input type="text" placeholder="ZIP code" required class="form-input">
+                        </div>
+                        <input type="tel" placeholder="Phone" required class="form-input full">
+                    </section>
+
+                    <!-- Payment -->
+                    <section class="form-section">
+                        <h3>Payment</h3>
+                        <p class="subtitle">All transactions are secure and encrypted.</p>
+                        <div class="payment-box">
+                            <div class="payment-header">
+                                <span>Credit Card</span>
+                                <div class="card-icons">
+                                    <!-- Simple placeholders for card icons -->
+                                    <span class="card-icon">VISA</span>
+                                    <span class="card-icon">MC</span>
+                                </div>
+                            </div>
+                            <div class="payment-body">
+                                <input type="text" placeholder="Card number" class="form-input full" required>
+                                <div class="form-row two-col">
+                                    <input type="text" placeholder="Expiration (MM / YY)" class="form-input" required>
+                                    <input type="text" placeholder="Security code" class="form-input" required>
+                                </div>
+                                <input type="text" placeholder="Name on card" class="form-input full" required>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="form-actions">
+                        <a href="index.html" class="return-link">
+                            < Return to cart</a>
+                                <button type="submit" class="btn btn-primary">Pay Now</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Right Column: Order Summary -->
+            <div class="order-summary-sidebar fade-in">
+                <div class="summary-content">
+                    <div class="product-preview">
+                        <div class="preview-image-badge">
+                            <img src="assets/images/hero.png" alt="Lumina Essence">
+                            <span class="notification-badge" id="checkout-qty">1</span>
+                        </div>
+                        <div class="preview-text">
+                            <h4>Lumina Essence Daily Serum</h4>
+                            <span class="variant">30ml / 1.0 fl oz</span>
+                        </div>
+                        <div class="preview-price">$85.00</div>
+                    </div>
+
+                    <div class="discount-code">
+                        <input type="text" placeholder="Discount code" class="form-input">
+                        <button class="btn btn-outline small">Apply</button>
+                    </div>
+
+                    <div class="pricing-rows">
+                        <div class="row">
+                            <span>Subtotal</span>
+                            <span id="checkout-subtotal">$85.00</span>
+                        </div>
+                        <div class="row">
+                            <span>Shipping</span>
+                            <span>Free</span>
+                        </div>
+                    </div>
+
+                    <div class="total-row">
+                        <span>Total</span>
+                        <div class="total-price">
+                            <span class="currency">USD</span>
+                            <span id="checkout-total">$85.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="checkout-footer">
+        <div class="container">
+            <p>&copy; 2026 Lumina Essence. Use of this site implies agreement with our User Agreement.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

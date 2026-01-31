@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="LUMINA Essence - Experience the pinnacle of hydration and radiance with our premium skincare serum.">
+    <meta name="theme-color" content="#F9F7F2">
+    <title>LUMINA Essence | Radiance Redefined</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;400;500;600&family=Inter:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Free complimentary shipping on all orders over $75</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <a href="#" class="logo">LUMINA.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <button class="cart-btn" aria-label="Cart">
+                    <svg class="cart-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-text fade-in-up">
+                <span class="pre-title">The New Standard</span>
+                <h1>Radiance,<br>Bottled.</h1>
+                <p>Unlock your skin's potential with the serum that hydrates, repairs, and illuminates.</p>
+                <div class="hero-btns">
+                    <a href="#product" class="btn btn-primary">Shop Now - $85</a>
+                    <a href="#details" class="btn btn-outline">Explore</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <div class="image-wrapper">
+                    <img src="assets/images/hero.png" alt="Lumina Essence Bottle on a podium" loading="eager">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scroll Text Strip -->
+    <div class="scrolling-text">
+        <div class="track">
+            <span>Clean Beauty</span> • <span>Cruelty Free</span> • <span>Vegan Formula</span> • <span>Dermatologist
+                Tested</span> • <span>Sustainable Packaging</span> •
+            <span>Clean Beauty</span> • <span>Cruelty Free</span> • <span>Vegan Formula</span> • <span>Dermatologist
+                Tested</span> • <span>Sustainable Packaging</span> •
+        </div>
+    </div>
+
+    <!-- Product Introduction / Story -->
+    <section id="details" class="intro-section">
+        <div class="container intro-grid">
+            <div class="intro-image reveal">
+                <img src="assets/images/texture.png" alt="Rich creamy texture of Lumina Essence">
+            </div>
+            <div class="intro-content reveal">
+                <h2>Nature Meets<br>Science</h2>
+                <p>We believe skincare should be a ritual, not a routine. LUMINA Essence combines ancient botanical
+                    wisdom with cutting-edge dermatology to deliver a serum that feels as good as it works.</p>
+                <ul class="feature-list">
+                    <li>
+                        <h3>Hydration</h3>
+                        <p>Deeply penetrates to lock in moisture for 24 hours.</p>
+                    </li>
+                    <li>
+                        <h3>Restoration</h3>
+                        <p>Repairs skin barrier and reduces fine lines.</p>
+                    </li>
+                    <li>
+                        <h3>Glow</h3>
+                        <p>Enhances natural luminosity for a glass-skin finish.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients Parallax/Highlight -->
+    <section id="ingredients" class="ingredients-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pure Ingredients</h2>
+                <p>No fillers. Just potent, active botanicals.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card reveal delay-1">
+                    <span class="card-number">01</span>
+                    <h3>Hyaluronic Acid</h3>
+                    <p>The gold standard for hydration, holding 1000x its weight in water.</p>
+                </div>
+                <div class="card reveal delay-2">
+                    <span class="card-number">02</span>
+                    <h3>Niacinamide</h3>
+                    <p>Smoothes texture and evens out skin tone for a flawless finish.</p>
+                </div>
+                <div class="card reveal delay-3">
+                    <span class="card-number">03</span>
+                    <h3>Rosehip Oil</h3>
+                    <p>Rich in vitamins A and C to boost collagen and brightness.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section id="product" class="product-purchase">
+        <div class="container purchase-container">
+            <div class="product-info-col">
+                <span class="highlight-tag">Best Seller</span>
+                <h2>Lumina Essence<br>Daily Serum</h2>
+                <div class="price">$85.00 <span class="subtext">/ 30ml</span></div>
+                <p class="description">A lightweight, fast-absorbing serum that transforms dull, tired skin into a
+                    radiant complexion instantly.</p>
+
+                <div class="purchase-actions">
+                    <div class="quantity-selector">
+                        <button class="qty-btn minus">-</button>
+                        <input type="number" value="1" min="1" id="qty-input" readonly>
+                        <button class="qty-btn plus">+</button>
+                    </div>
+                    <button id="add-to-cart" class="btn btn-primary full-width">Add to Cart</button>
+                </div>
+                <div class="shipping-note">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="icon-check">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                        <path d="M8 12l2.5 2.5L16 9" stroke="currentColor" stroke-width="2" />
+                    </svg>
+                    <span>In stock - Ships within 24 hours</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">LUMINA.</div>
+            <div class="footer-links">
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy</a>
+            </div>
+            <div class="newsletter">
+                <p>Join the inner circle.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" aria-label="Email">
+                    <button type="submit">→</button>
+                </form>
+            </div>
+        </div>
+        <div class="citation container">
+            <p>&copy; 2026 Lumina Essence. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" aria-label="Close cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items injected via JS -->
+            <p class="empty-cart-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Subtotal</span>
+                <span id="drawer-subtotal">$0.00</span>
+            </div>
+            <p class="shipping-info">Shipping, taxes, and discounts calculated at checkout.</p>
+            <button id="checkout-btn" class="btn btn-primary full-width">Result to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
